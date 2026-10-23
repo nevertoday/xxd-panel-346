@@ -1,0 +1,212 @@
+<div align="center">
+
+# XXD Panel 346｜棱纹玻璃
+
+Keep the photograph above. Below, the subject is pushed into a full-bleed close-up with the clutter removed, as if photographed through a pane of vertical fluted glass: very fine, dense ribs, the image inside each one narrowed and shifted a little, outlines breaking into fine vertical serrations, a thin bright line on every rib edge; translucent afternoon warmth, the background melted into soft colour patches, and a cream lifestyle-magazine masthead on the blurred side.
+
+<a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
+
+</div>
+
+> Original prompt (five-language entry): [简中](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md).
+
+## 16:9 Left–Right Samples
+
+Twenty Unsplash portrait photographs on twenty themes different from the top–bottom set, each rebuilt as one complete 16:9 left–right canvas. The photograph stays on the left; on the right is a full-bleed close-up through fine, dense vertical fluted glass, exact 50:50. The language again rotates through the five locales. The portrait themes favour clearly outlined subjects — profiles, dancers, flowers, animals and drinks — to show how, in a narrower half, the subject leans to one side, keeps a little headroom, and leaves the blurred side to the masthead and cover notes.
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 346 sample 21 · Woman looking up"><br><sub>21 · Woman looking up</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 346 sample 22 · Rose"><br><sub>22 · Rose</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 346 sample 23 · Ginger cat"><br><sub>23 · Ginger cat</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 346 sample 24 · Ballet dancer"><br><sub>24 · Ballet dancer</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 346 sample 25 · Lighthouse"><br><sub>25 · Lighthouse</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 346 sample 26 · Poodle"><br><sub>26 · Poodle</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 346 sample 27 · Poppies in hand"><br><sub>27 · Poppies in hand</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 346 sample 28 · Violinist"><br><sub>28 · Violinist</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 346 sample 29 · Old fashioned"><br><sub>29 · Old fashioned</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 346 sample 30 · Peacock"><br><sub>30 · Peacock</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 346 sample 31 · Runner"><br><sub>31 · Runner</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 346 sample 32 · Zebra"><br><sub>32 · Zebra</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 346 sample 33 · Camel"><br><sub>33 · Camel</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 346 sample 34 · Latte pour"><br><sub>34 · Latte pour</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 346 sample 35 · Ferris wheel"><br><sub>35 · Ferris wheel</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 346 sample 36 · Tiger"><br><sub>36 · Tiger</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 346 sample 37 · Dancing couple"><br><sub>37 · Dancing couple</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 346 sample 38 · Grapes"><br><sub>38 · Grapes</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 346 sample 39 · Girl reading"><br><sub>39 · Girl reading</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 346 sample 40 · King penguin"><br><sub>40 · King penguin</sub></td>
+  </tr>
+</table>
+
+## 3:4 Top–Bottom Samples
+
+Twenty Unsplash landscape photographs with a clear subject, each rebuilt as one complete 3:4 top–bottom canvas. The photograph stays above; below is a full-bleed close-up seen through fine, dense vertical fluted glass, exact 50:50. The source brief sets no language, so the samples rotate through Simplified Chinese, English, Japanese, Korean and Arabic, and the model draws each masthead from a small action happening in the photo. Themes lean on human moments, animal faces, fruit and flowers and old objects, to show how distant, busy or tiny subjects are pushed close, cleared of clutter, given a background melted into colour patches, and always keep the face or most recognisable part in frame.
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-01.png" alt="XXD Panel 346 sample 01 · Woman sipping coffee"><br><sub>01 · Woman sipping coffee</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-02.png" alt="XXD Panel 346 sample 02 · Golden retriever"><br><sub>02 · Golden retriever</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 346 sample 03 · Sunflower"><br><sub>03 · Sunflower</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 346 sample 04 · Horse"><br><sub>04 · Horse</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 346 sample 05 · Cyclist"><br><sub>05 · Cyclist</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 346 sample 06 · Red fox"><br><sub>06 · Red fox</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 346 sample 07 · Children chasing bubbles"><br><sub>07 · Children chasing bubbles</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 346 sample 08 · Cherries"><br><sub>08 · Cherries</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 346 sample 09 · Roe deer"><br><sub>09 · Roe deer</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 346 sample 10 · Old man reading the paper"><br><sub>10 · Old man reading the paper</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 346 sample 11 · Vintage car"><br><sub>11 · Vintage car</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 346 sample 12 · Oranges"><br><sub>12 · Oranges</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 346 sample 13 · Woman in a straw hat"><br><sub>13 · Woman in a straw hat</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 346 sample 14 · Surfer"><br><sub>14 · Surfer</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 346 sample 15 · Ice cream cone"><br><sub>15 · Ice cream cone</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 346 sample 16 · Hands on a piano"><br><sub>16 · Hands on a piano</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 346 sample 17 · Hot air balloon"><br><sub>17 · Hot air balloon</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 346 sample 18 · Corgi"><br><sub>18 · Corgi</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 346 sample 19 · Alpaca"><br><sub>19 · Alpaca</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 346 sample 20 · Sourdough loaf"><br><sub>20 · Sourdough loaf</sub></td>
+  </tr>
+</table>
+
+## Best-fit situations and problems solved
+
+For turning an everyday photograph into a lifestyle-magazine cover: someone holding a cup, a dog's face, a flower, a cat, an old car, a loaf fresh from the oven. It also rescues weak compositions, busy backgrounds or tiny subjects — the lower half pushes the subject into a full-bleed close-up, deletes the clutter and melts the background into large colour patches, turning the photo into a convincing cover. When the photograph is a scene, only one object or fragment is pushed close.
+
+The key is very fine, dense vertical ribs laid edge to edge across the whole lower half, the image in each rib narrowed and offset, outlines broken into fine vertical serrations, a thin bright line on each rib edge — while the subject stays instantly recognisable and its face or most telling part is always in frame. The light is translucent afternoon warmth with near-cream highlights and soft colour-patch backgrounds; a large two-line thin serif masthead at top left, then small letter-spaced uppercase sans-serif lines, a short rule and two or three cover notes, all in cream on the blurred side and never over the face. Avoid a full-scene copy, wide sparse or smeared ribs, a visible glass frame, a shrunken subject with empty margins, text over the face, an illustrated look and overall greyness.
+
+## Usage tips
+
+- **Start with one clear photo:** choose a source whose subject, action, and relationships are easy to recognize before choosing the delivery format.
+- **Join the parameters in one sentence:** say “top-bottom / left-right / design-only + 16:9 / 3:4 / phone wallpaper”; you can also name desktop, tablet, or smartwatch sizes.
+- **State what must stay:** identify the people, objects, actions, relationships, and copy to preserve, while leaving room for the style to design the layout.
+- **Choose a text mode:** let the model write from the image, lock exact wording with `--text exact --copy`, or remove text completely with `--text none`.
+- **Clarify reality and design regions:** for top-bottom or left-right, say which region keeps the photograph and which region is redesigned; for design-only and wallpapers, say that the whole canvas is redesigned.
+- **Test one image before batching:** confirm mode, ratio, text, and language on one source, then reuse the settings for a folder; change one variable per iteration.
+
+## Getting started
+
+Install from GitHub:
+
+```bash
+npx skills add https://github.com/nevertoday/xxd-panel-346 --skill xxd-panel-346
+```
+
+Restart the agent session after installation, then invoke `$xxd-panel-346`. Add `--global --agent codex --yes` when a user-level Codex installation is wanted.
+
+Common examples:
+
+```text
+/xxd-panel-346 photo.jpg --mode top-bottom --size 3:4 --text prompt --locale en-US
+/xxd-panel-346 photo.jpg --mode left-right --size 16:9 --text prompt --locale en-US
+/xxd-panel-346 photo.jpg --mode design-only --size 9:16 --text none --prefs off
+/xxd-panel-346 ./photos --mode design-only --size auto,3:4 --text prompt --locale ja-JP
+```
+
+See [SKILL.md](SKILL.md) for the full runtime contract and the [English](references/xxd-panel-346-prompt.en.md) or [Chinese](references/xxd-panel-346-prompt.zh-CN.md) runtime adapter.
+
+## Original prompt
+
+The [complete Chinese source](references/original-prompt/zh-CN.md) is preserved verbatim and is the sole creative and aesthetic authority at runtime. This batch provides five-language usage documentation, without four additional long-form translations. Style summaries are for discovery only and never replace the source.
+
+## Quick fit check
+
+Keep the source identity while redirecting composition; retain the material signature while actively leaving space. Choose exact text, generated copy or no text, with single-image or recursive directory processing and the four delivery modes below.
+
+## Four output modes
+
+- `top-bottom`: exactly two full-width regions, reality above and design below, 50% each.
+- `left-right`: exactly two full-height regions, reality left and design right, 50% each; it never rotates into a top-bottom layout.
+- `design-only`: the full canvas contains only Panel 346's designed translation; the photograph remains a non-visible reference.
+- `wallpaper-pack`: creates complete artworks for phone, iPad, desktop, and watch, either `linked` as a coherent family or `independent` as four separate works.
+
+Modes and sizes may be combined. Supported sizes include `1:1`, `3:4`, `4:3`, `4:5`, `5:4`, `2:3`, `3:2`, `9:16`, `16:9`, `21:9`, `5:7`, `7:5`, and exact pixels. Text can be prompt-generated, user-exact, or absent. A directory is inventoried recursively and every source is isolated while sharing one set of delivery settings; final PNG files remain flat in one fresh task directory.
+
+<!-- xxd-readme-ads:start -->
+## About XXD
+
+XXD is Xiaoxiaodong's abbreviated brand name. This project is created and maintained by [@xiaoxiaodong01](https://x.com/xiaoxiaodong01).
+
+## Xiaoxiaodong multi-platform membership · CNY 699/year
+
+> **Advertising disclosure:** The QR code, membership, and paid-service links below are XXD promotional information. Scanning or purchasing is entirely optional and does not affect access to this open-source project.
+
+One annual membership unlocks three benefits together: **Knowledge Planet + the XXD Member Prompt Library + membership for all General Skills**. They are included in one membership; no separate purchase is required.
+
+<!-- xxd-panel-command-system:start -->
+
+### How the Skills work together
+
+| Level | Included | What it does |
+|---|---|---|
+| **General** | [`xxd-panel-all`](https://github.com/xiaoxiaodong-ai/xxd-panel-all) | Detects available numbered Skills, recommends them by image, theme, or use, and organizes multi-style and batch tasks. |
+| **Soldier** | `xxd-panel-NNN` | Each numbered Skill follows its own original brief and aesthetic to complete the specific task assigned by the General. |
+
+<!-- xxd-panel-command-system:end -->
+
+### What you receive
+
+1. **One-to-one WeChat AI learning and project support**
+   Add Xiaoxiaodong on WeChat via the QR code below to discuss AI learning, tools, and real projects one to one, with practical guidance and answers. Representative questions may be organized into member resources.
+2. **A growing member prompt library**
+   The [XXD Member Prompt Library](https://vip.xiaoxiaodong.ai/) currently contains about 32,000 prompts and will keep expanding, with a goal of exceeding 100,000.
+3. **All General Skills and usage support**
+   One membership covers every General Skill, with usage guidance and Q&A when you need help.
+4. **Priority for high-need requests**
+   Frequently requested, high-need prompts and Skills are reviewed and developed first where appropriate.
+
+### How to join
+
+- [Activate membership on the member website](https://vip.xiaoxiaodong.ai/).
+- Or scan the QR code below to add Xiaoxiaodong on WeChat for one-to-one activation support.
+
+<p align="center"><a href="https://xiaoxiaodong.pages.dev/assets/wechat-qr.png"><img src="https://xiaoxiaodong.pages.dev/assets/wechat-qr.png" alt="Contact Xiaoxiaodong" width="280"></a></p>
+<!-- xxd-readme-ads:end -->
+
+## License
+
+This project—including the Skill, prompts, scripts, documentation, and accompanying sample images—is licensed under the **PolyForm Noncommercial License 1.0.0**. See [LICENSE](LICENSE) for the full legal text and <https://polyformproject.org/licenses/noncommercial/1.0.0> for the official page.
+
+In plain language:
+
+- Individuals may use it for study, research, experimentation, testing, hobby projects, and private entertainment. Charities, educational institutions, public research, safety or health organisations, environmental organisations, and government institutions may also use it.
+- For **noncommercial purposes**, you may use, copy, modify, create derivative works, and share it. When sharing, you must also provide this license (or the link above) and every `Required Notice:` statement supplied by the author.
+- It may not be used in commercial products or services, paid delivery, sale of access or licences, or any use expected to lead to commercial application. Obtain separate written permission from the copyright holder before commercial use.
+- The agreement grants only the copyright licence and limited patent licence expressly stated. It grants no trademarks, brand names, or other unstated rights, and you may not sublicense your licence to others.
+- After written notice of a violation, you must return to compliance and take practical remedial steps within 32 days, or the licences terminate immediately. A written patent-infringement claim also terminates the patent licence.
+- The material is provided “as is”, without warranty to the extent permitted by law. Users bear the risks and potential losses arising from its use.

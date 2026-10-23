@@ -1,0 +1,4 @@
+interface:
+  display_name: "XXD Panel 346"
+  short_description: "棱纹玻璃近景：上半保留原照，下半把主体推成满版近景，像隔着极细极密的竖向棱纹玻璃拍下，通透暖光，配杂志封面式细线衬线刊名"
+  default_prompt: "Use $xxd-panel-346 to transform my photograph following the complete canonical source brief."
