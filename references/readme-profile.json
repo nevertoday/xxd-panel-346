@@ -1,0 +1,119 @@
+{
+  "skill_description": "XXD Panel 346｜Fluted Glass Cover: keeps the photo and pushes its subject into a full-bleed photographic close-up seen as if through vertical fluted glass — very fine, dense ribs covering the whole design, the image inside each rib narrowed and shifted slightly so outlines break into fine vertical serrations, a thin bright line on every rib edge, translucent warm afternoon light, the background melted into soft colour patches and the face or most recognisable part always in frame — finished as a lifestyle-magazine cover with a cream two-line thin serif masthead, spaced small sans-serif capitals, a short rule and cover notes on the blurred side; any Chinese is Simplified. It stays photographic, not illustrated. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-346 or asks for a fluted or reeded glass effect or a dreamy magazine cover from a photo.",
+  "short_description": "棱纹玻璃：把照片主体推成隔着细密竖棱玻璃拍下的满版近景，配杂志封面刊名",
+  "zh-CN": {
+    "name": "棱纹玻璃",
+    "tagline": "把照片主体推成满版近景，像隔着细密竖棱玻璃拍下的杂志封面。",
+    "look": "主体被推近成满版近景，杂物删掉，仍是照片的真实质感，但整张像隔着一块竖向棱纹玻璃拍下：竖棱极细极密，每条里的影像被压窄、错开一点，轮廓碎成细密的竖向小锯齿，棱边各有一道细亮线，看不到玻璃边框。光线是通透的午后暖光，高光接近奶白，背景虚成柔和的色斑，脸或最能认出主体的部分一定在画面里。虚化的一侧放一组奶白色的杂志封面字：左上两行大号细线衬线刊名，下面是字距拉开的小号大写无衬线字、一道短横线和两三行注记，写照片里此刻的一个小动作、声音或温度；中文用简体，照片那一半不放字。",
+    "traits": [
+      "满版近景",
+      "细密竖向棱纹玻璃",
+      "竖向小锯齿",
+      "通透午后暖光",
+      "背景色斑",
+      "细线衬线刊名"
+    ],
+    "good": [
+      "有脸或一眼能认的局部的近景：捧着杯子的人、一只狗的脸、一只猫",
+      "光线温暖、颜色干净的日常物件：一朵花、一块刚出炉的面包、一辆老车",
+      "想做成生活方式杂志封面或社交头图的照片"
+    ],
+    "poor": [
+      "需要看清完整场景或很多人的照片，这里只推近一个单体或片段",
+      "要求画面锐利、细节清晰的需求，棱纹会把轮廓切碎",
+      "想要插画感、灰暗冷调、浓重黑影或不要任何文字的封面"
+    ]
+  },
+  "en": {
+    "name": "Fluted Glass Cover",
+    "tagline": "Pushes the subject of your photo into a full-bleed close-up, like a magazine cover shot through fine fluted glass.",
+    "look": "The subject is pushed into a full-bleed close-up with the clutter removed; it stays a real photograph, but the whole half looks shot through vertical fluted glass. The ribs are very fine and dense, the image inside each is narrowed and shifted slightly so outlines break into fine vertical serrations, each rib edge carries a thin bright line, and no glass frame is visible. The light is translucent warm afternoon light with cream highlights, the background melts into soft colour patches, and the face or most recognisable part always stays in frame. On the blurred side sits a cream magazine-cover set: a large two-line thin serif masthead at top left, then spaced small sans-serif capitals, a short rule and two or three cover notes about a small action, sound or temperature in the moment; any Chinese is Simplified, and the photo half carries no text.",
+    "traits": [
+      "Full-bleed close-up",
+      "Fine vertical fluted glass",
+      "Vertical serrations",
+      "Warm afternoon light",
+      "Blurred colour patches",
+      "Thin serif masthead"
+    ],
+    "good": [
+      "Close-ups with a face or an instantly recognisable part: someone holding a cup, a dog's face, a cat",
+      "Everyday objects in warm light and clean colour: a flower, a loaf fresh from the oven, an old car",
+      "Photos you want as a lifestyle-magazine cover or social header"
+    ],
+    "poor": [
+      "Photos where a whole scene or many people must show, since only one element or fragment is brought close",
+      "Requests for crisp, sharp detail, since the ribs break outlines apart",
+      "Requests for an illustrated look, grey cold tones, heavy black shadows or a cover with no text at all"
+    ]
+  },
+  "ja": {
+    "name": "リブガラスの表紙",
+    "tagline": "写真の主役を、細かな縦リブのガラス越しに撮った雑誌の表紙のような全面クローズアップにします。",
+    "look": "主役を全面のクローズアップまで寄せ、雑多なものを取り除きます。写真本来の質感はそのままに、全体が縦のリブガラス越しに撮ったように見えます。リブはごく細かく密で、一本ごとに像が細く押し縮められて少しずれ、輪郭は細かな縦のギザギザに砕け、リブの縁にはそれぞれ細い光の線が走ります。ガラスの枠は見えません。光は透き通った午後の暖かい光で、ハイライトはミルクのような白、背景は柔らかな色の斑点にぼけ、顔や主役をいちばん見分けられる部分は必ず画面に入ります。ぼけた側にはミルク白の雑誌表紙の文字組みが置かれます。左上に大きな細線セリフ体の誌名を二行、その下に字間を広げた小さな大文字のサンセリフ、短い横線、写真のその瞬間の小さな動きや音や温度を書いた二、三行の注記。中国語は簡体字を使い、写真側には文字を入れません。",
+    "traits": [
+      "全面のクローズアップ",
+      "細かな縦リブのガラス",
+      "縦の細かなギザギザ",
+      "透明な午後の暖かい光",
+      "ぼけた色の斑点",
+      "細線セリフ体の誌名"
+    ],
+    "good": [
+      "顔や一目でわかる部分があるクローズアップ：カップを手にした人、犬の顔、猫",
+      "暖かい光ときれいな色の日常の物：一輪の花、焼きたてのパン、古い車",
+      "ライフスタイル誌の表紙や SNS のヘッダーにしたい写真"
+    ],
+    "poor": [
+      "場面全体や大勢の人を見せたい写真（一つの単体か一部分だけを寄せて撮ります）",
+      "シャープで細部まで鮮明な仕上がりを求める場合（リブが輪郭を砕きます）",
+      "イラスト風、灰色がかった冷たい色調、濃い黒い影、文字のない表紙を求める場合"
+    ]
+  },
+  "ko": {
+    "name": "골유리 표지",
+    "tagline": "사진 속 주인공을 촘촘한 세로 골유리 너머로 찍은 잡지 표지 같은 화면 가득한 클로즈업으로 만듭니다.",
+    "look": "주인공을 화면 가득한 클로즈업으로 당기고 잡동사니는 지웁니다. 사진의 실제 질감은 그대로지만 전체가 세로 골유리 너머로 찍은 듯 보입니다. 골은 아주 가늘고 촘촘하며, 골마다 이미지가 좁게 눌리고 조금씩 어긋나 윤곽이 가는 세로 톱니로 부서지고, 골 가장자리마다 가는 밝은 선이 있습니다. 유리 테두리는 보이지 않습니다. 빛은 투명한 오후의 따뜻한 빛이고 하이라이트는 우윳빛 흰색, 배경은 부드러운 색 얼룩으로 흐려지며, 얼굴이나 주인공을 가장 잘 알아볼 수 있는 부분은 반드시 화면 안에 있습니다. 흐린 쪽에는 우윳빛 잡지 표지 글자가 놓입니다. 왼쪽 위에 큰 가는 세리프 제호 두 줄, 그 아래 자간을 넓힌 작은 대문자 산세리프, 짧은 가로선, 사진 속 그 순간의 작은 동작이나 소리, 온도를 적은 주석 두세 줄입니다. 중국어는 간체자를 쓰고, 사진 쪽에는 글자를 넣지 않습니다.",
+    "traits": [
+      "화면 가득한 클로즈업",
+      "가늘고 촘촘한 세로 골유리",
+      "세로 톱니 윤곽",
+      "투명한 오후 햇빛",
+      "흐린 색 얼룩",
+      "가는 세리프 제호"
+    ],
+    "good": [
+      "얼굴이나 한눈에 알아볼 부분이 있는 클로즈업: 컵을 든 사람, 강아지 얼굴, 고양이",
+      "따뜻한 빛과 깨끗한 색의 일상 사물: 꽃 한 송이, 갓 구운 빵, 오래된 자동차",
+      "라이프스타일 잡지 표지나 SNS 헤더로 쓰고 싶은 사진"
+    ],
+    "poor": [
+      "장면 전체나 많은 사람이 보여야 하는 사진(단일 요소나 일부만 당겨 찍습니다)",
+      "선명하고 날카로운 디테일을 원하는 경우(골유리가 윤곽을 부숩니다)",
+      "일러스트 느낌, 칙칙한 차가운 톤, 짙은 검은 그림자, 글자 없는 표지를 원하는 경우"
+    ]
+  },
+  "ar": {
+    "name": "غلاف الزجاج المضلّع",
+    "tagline": "يقرّب العنصر الرئيسي في صورتك إلى لقطة تملأ الإطار، كغلاف مجلة مصوَّر من خلف زجاج مضلّع دقيق.",
+    "look": "يُقرَّب العنصر حتى يملأ الإطار وتُحذف الفوضى من حوله؛ يبقى صورة فوتوغرافية حقيقية، لكن النصف كله يبدو ملتقطاً من خلف زجاج بأضلاع عمودية. الأضلاع رفيعة جداً ومتراصّة، والصورة داخل كل ضلع مضغوطة ومنزاحة قليلاً فتتكسّر الحدود إلى تسنينات عمودية دقيقة، وعلى حافة كل ضلع خط مضيء رفيع، ولا يظهر إطار الزجاج. الضوء ضوء عصر دافئ شفّاف وإضاءاته بلون الكريم، والخلفية تذوب في بقع لونية ناعمة، والوجه أو أوضح جزء من العنصر يبقى دائماً داخل الإطار. وعلى الجانب المغبّش مجموعة نصوص غلاف مجلة بلون الكريم: اسم مجلة كبير بخط مذيّل رفيع في سطرين أعلى اليسار، تحته حروف كبيرة صغيرة الحجم غير مذيّلة متباعدة، وخط قصير، وسطران أو ثلاثة من ملاحظات الغلاف عن حركة صغيرة أو صوت أو حرارة اللحظة؛ وأي نص صيني يُكتب بالصينية المبسّطة، ولا يوضع نص على نصف الصورة.",
+    "traits": [
+      "لقطة مقرّبة تملأ الإطار",
+      "زجاج مضلّع عمودي دقيق",
+      "تسنينات عمودية",
+      "ضوء عصر دافئ",
+      "بقع لونية مغبّشة",
+      "اسم مجلة بخط مذيّل رفيع"
+    ],
+    "good": [
+      "لقطات مقرّبة فيها وجه أو جزء يُعرف فوراً: شخص يحمل كوباً، وجه كلب، قطة",
+      "أشياء يومية في ضوء دافئ وألوان نظيفة: زهرة، رغيف خرج للتو من الفرن، سيارة قديمة",
+      "صور تريدها غلافاً لمجلة أسلوب حياة أو صورة رأسية لحساب على منصّات التواصل"
+    ],
+    "poor": [
+      "صور يجب أن يظهر فيها مشهد كامل أو أشخاص كثيرون، إذ لا يُقرَّب إلا عنصر واحد أو جزء منه",
+      "طلب تفاصيل حادّة واضحة، لأن الأضلاع تكسّر الحدود",
+      "طلب مظهر مرسوم أو ألوان باردة رمادية أو ظلال سوداء كثيفة أو غلاف بلا أي نص"
+    ]
+  }
+}

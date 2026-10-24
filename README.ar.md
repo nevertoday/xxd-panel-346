@@ -1,158 +1,272 @@
-<div align="center">
+<div align="center" dir="rtl">
 
-# XXD Panel 346｜棱纹玻璃
+# XXD Panel 346｜غلاف الزجاج المضلّع
 
-الصورة في الأعلى. في الأسفل يُقرَّب الموضوع إلى لقطة قريبة تملأ المساحة وتُحذف الفوضى، كأنه صُوِّر عبر لوح من الزجاج المضلَّع عموديًا: أضلاع دقيقة جدًا ومتلاصقة، تنضغط الصورة داخل كل ضلع وتنزاح قليلًا، فتتكسر الحواف إلى مسننات عمودية دقيقة، وعلى حافة كل ضلع خط ضوء رفيع؛ دفء شفاف كضوء ما بعد الظهيرة، وخلفية تذوب في بقع لونية ناعمة، وترويسة مجلة بلون كريمي على الجانب الضبابي.
+**يقرّب العنصر الرئيسي في صورتك إلى لقطة تملأ الإطار، كغلاف مجلة مصوَّر من خلف زجاج مضلّع دقيق.**
 
-<a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <a href="README.ar.md">العربية</a>
+<a href="README.md">简体中文</a> · <a href="README.en.md">English</a> · <a href="README.ja.md">日本語</a> · <a href="README.ko.md">한국어</a> · <strong>العربية</strong>
 
 </div>
 
-> مدخل النص الأصلي (باللغات الخمس): [简中](references/original-prompt/zh-CN.md) · [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md).
-
-## نماذج 16:9 يسار–يمين
-
-عشرون صورة عمودية من Unsplash بعشرين موضوعًا مختلفًا عن مجموعة الأعلى–الأسفل، وكل منها لوحة 16:9 يسار–يمين مكتملة. تبقى الصورة في اليسار، وفي اليمين لقطة قريبة تملأ المساحة عبر زجاج مضلَّع عمودي دقيق ومتلاصق، مناصفة دقيقة 50:50. وتتناوب اللغة هنا أيضًا بين اللغات الخمس. اخترنا مواضيع عمودية واضحة الحدود — وجوه جانبية وراقصين وزهورًا وحيوانات ومشروبات — لنُظهر كيف ينزاح الموضوع إلى جانب في نصف أضيق، ويترك فراغًا صغيرًا فوقه، ويُبقي الجانب الضبابي لترويسة الغلاف وملاحظاته.
+<div dir="rtl">
 
 <table>
   <tr>
-    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 346 sample 21 · امرأة تنظر إلى الأعلى"><br><sub>21 · امرأة تنظر إلى الأعلى</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 346 sample 22 · وردة"><br><sub>22 · وردة</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 346 sample 23 · قط برتقالي"><br><sub>23 · قط برتقالي</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 346 sample 24 · راقصة باليه"><br><sub>24 · راقصة باليه</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 346 sample 25 · منارة"><br><sub>25 · منارة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 346 sample 26 · كلب بودل"><br><sub>26 · كلب بودل</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 346 sample 27 · شقائق في اليد"><br><sub>27 · شقائق في اليد</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 346 sample 28 · عازف كمان"><br><sub>28 · عازف كمان</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 346 sample 29 · كوكتيل أولد فاشند"><br><sub>29 · كوكتيل أولد فاشند</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 346 sample 30 · طاووس"><br><sub>30 · طاووس</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 346 sample 31 · عدّاء"><br><sub>31 · عدّاء</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 346 sample 32 · حمار وحشي"><br><sub>32 · حمار وحشي</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 346 sample 33 · جمل"><br><sub>33 · جمل</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 346 sample 34 · صبّ اللاتيه"><br><sub>34 · صبّ اللاتيه</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 346 sample 35 · عجلة دوّارة"><br><sub>35 · عجلة دوّارة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 346 sample 36 · نمر"><br><sub>36 · نمر</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 346 sample 37 · ثنائي يرقص"><br><sub>37 · ثنائي يرقص</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 346 sample 38 · عنب"><br><sub>38 · عنب</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 346 sample 39 · فتاة تقرأ"><br><sub>39 · فتاة تقرأ</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 346 sample 40 · بطريق ملكي"><br><sub>40 · بطريق ملكي</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-01.png" alt="XXD Panel 346 · 01 · امرأة ترتشف القهوة"><br><sub>01 · امرأة ترتشف القهوة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-02.png" alt="XXD Panel 346 · 02 · كلب غولدن ريتريفر"><br><sub>02 · كلب غولدن ريتريفر</sub></td>
   </tr>
 </table>
 
-## نماذج 3:4 أعلى–أسفل
+<p align="center"><sub>في الأعلى الصورة الأصلية، وفي الأسفل الصورة نفسها بهذا الأسلوب.</sub></p>
 
-عشرون صورة أفقية من Unsplash بموضوع واضح، كل منها لوحة 3:4 أعلى–أسفل مكتملة. تبقى الصورة في الأعلى، وفي الأسفل لقطة قريبة تملأ المساحة عبر زجاج مضلَّع عمودي دقيق ومتلاصق، مناصفة دقيقة 50:50. لا يحدد الموجّه الأصلي لغة، لذا تتناوب النماذج بين الصينية المبسطة والإنجليزية واليابانية والكورية والعربية، ويستخلص النموذج عنوان كل غلاف من حركة صغيرة تحدث في الصورة. تميل الموضوعات إلى لحظات بشرية ووجوه حيوانات وفاكهة وزهور وأشياء قديمة، لتُظهر كيف تُقرَّب الصور البعيدة أو المزدحمة أو ذات الموضوع الصغير، وتُزال منها الفوضى، وتذوب خلفيتها في بقع لونية، ويبقى الوجه أو الجزء الأوضح دائمًا داخل الإطار.
+## ما هذا
 
-<table>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-01.png" alt="XXD Panel 346 sample 01 · امرأة ترتشف القهوة"><br><sub>01 · امرأة ترتشف القهوة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-02.png" alt="XXD Panel 346 sample 02 · كلب غولدن ريتريفر"><br><sub>02 · كلب غولدن ريتريفر</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 346 sample 03 · عباد الشمس"><br><sub>03 · عباد الشمس</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 346 sample 04 · حصان"><br><sub>04 · حصان</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 346 sample 05 · راكبة دراجة"><br><sub>05 · راكبة دراجة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 346 sample 06 · ثعلب أحمر"><br><sub>06 · ثعلب أحمر</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 346 sample 07 · أطفال يطاردون الفقاعات"><br><sub>07 · أطفال يطاردون الفقاعات</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 346 sample 08 · كرز"><br><sub>08 · كرز</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 346 sample 09 · يحمور"><br><sub>09 · يحمور</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 346 sample 10 · رجل مسن يقرأ الجريدة"><br><sub>10 · رجل مسن يقرأ الجريدة</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 346 sample 11 · سيارة كلاسيكية"><br><sub>11 · سيارة كلاسيكية</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 346 sample 12 · برتقال"><br><sub>12 · برتقال</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 346 sample 13 · امرأة بقبعة قش"><br><sub>13 · امرأة بقبعة قش</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 346 sample 14 · راكب أمواج"><br><sub>14 · راكب أمواج</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 346 sample 15 · بوظة في قمع"><br><sub>15 · بوظة في قمع</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 346 sample 16 · يدان على البيانو"><br><sub>16 · يدان على البيانو</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 346 sample 17 · منطاد هواء ساخن"><br><sub>17 · منطاد هواء ساخن</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 346 sample 18 · كلب كورغي"><br><sub>18 · كلب كورغي</sub></td>
-  </tr>
-  <tr>
-    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 346 sample 19 · ألبكة"><br><sub>19 · ألبكة</sub></td>
-    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 346 sample 20 · خبز العجين المخمّر"><br><sub>20 · خبز العجين المخمّر</sub></td>
-  </tr>
-</table>
+مهارة (Skill) لوكلاء الذكاء الاصطناعي مثل Claude Code وCodex. أعطها صورة فترسم عملاً نهائياً بصيغة PNG وفق الموجّه الأصلي للوحة 346.
 
-## الحالات المناسبة والمشكلات التي يحلها
+- **كيف تبدو النتيجة:** يُقرَّب العنصر حتى يملأ الإطار وتُحذف الفوضى من حوله؛ يبقى صورة فوتوغرافية حقيقية، لكن النصف كله يبدو ملتقطاً من خلف زجاج بأضلاع عمودية. الأضلاع رفيعة جداً ومتراصّة، والصورة داخل كل ضلع مضغوطة ومنزاحة قليلاً فتتكسّر الحدود إلى تسنينات عمودية دقيقة، وعلى حافة كل ضلع خط مضيء رفيع، ولا يظهر إطار الزجاج. الضوء ضوء عصر دافئ شفّاف وإضاءاته بلون الكريم، والخلفية تذوب في بقع لونية ناعمة، والوجه أو أوضح جزء من العنصر يبقى دائماً داخل الإطار. وعلى الجانب المغبّش مجموعة نصوص غلاف مجلة بلون الكريم: اسم مجلة كبير بخط مذيّل رفيع في سطرين أعلى اليسار، تحته حروف كبيرة صغيرة الحجم غير مذيّلة متباعدة، وخط قصير، وسطران أو ثلاثة من ملاحظات الغلاف عن حركة صغيرة أو صوت أو حرارة اللحظة؛ وأي نص صيني يُكتب بالصينية المبسّطة، ولا يوضع نص على نصف الصورة.
+- **كلمات مفتاحية:** لقطة مقرّبة تملأ الإطار · زجاج مضلّع عمودي دقيق · تسنينات عمودية · ضوء عصر دافئ · بقع لونية مغبّشة · اسم مجلة بخط مذيّل رفيع
+- **ما يمكنك صنعه:** مقارنة علوية سفلية (الصورة فوق والتصميم تحت)، أو مقارنة يمين ويسار، أو التصميم وحده، أو مجموعة خلفيات للهاتف والجهاز اللوحي والحاسوب والساعة. يمكنك اختيار أكثر من نوع وبأي نسبة أو أبعاد.
+- **ما ليس هو:** ليس فلتراً ولا قالباً: كل صورة تُرسم من جديد من صورتك، وكل صورة مهمة مستقلة.
 
-يناسب تحويل صورة يومية إلى غلاف مجلة أسلوب حياة: شخص يمسك كوبًا، وجه كلب، زهرة، قطة، سيارة قديمة، رغيف خرج للتو من الفرن. وينقذ أيضًا التكوين الضعيف أو الخلفية المزدحمة أو الموضوع الصغير — إذ يقرّب النصف السفلي الموضوع إلى لقطة تملأ المساحة، ويحذف الفوضى، ويذيب الخلفية في بقع لونية كبيرة، فتصير الصورة غلافًا مقنعًا. وحين تكون الصورة مشهدًا، يُقرَّب شيء واحد أو جزء واحد فقط.
+## ابدأ في ثلاث خطوات
 
-المفتاح أضلاع عمودية دقيقة جدًا ومتلاصقة تغطي النصف السفلي كله، تنضغط الصورة داخل كل ضلع وتنزاح، فتتكسر الحواف إلى مسننات عمودية دقيقة، وعلى حافة كل ضلع خط ضوء رفيع — ومع ذلك يبقى الموضوع معروفًا من أول نظرة، ويبقى وجهه أو جزؤه الأوضح داخل الإطار دائمًا. الضوء دفء شفاف كضوء ما بعد الظهيرة، والإضاءات العالية قريبة من الكريمي، والخلفية بقع لونية ناعمة؛ في الأعلى يسارًا عنوان كبير من سطرين بحرف رفيع ذي زوائد، وتحته أسطر صغيرة بحروف كبيرة بلا زوائد ومتباعدة، وخط قصير، وسطران أو ثلاثة من ملاحظات الغلاف، كلها بلون كريمي على الجانب الضبابي ولا تغطي الوجه. تجنّب نسخ المشهد كاملًا، والأضلاع العريضة المتباعدة أو الملطّخة، وظهور إطار الزجاج، وتصغير الموضوع مع هوامش فارغة، والنص فوق الوجه، والطابع التوضيحي، والرمادية العامة.
-
-## نصائح الاستخدام
-
-- **ابدأ بصورة واحدة واضحة:** اختر صورة يسهل تمييز موضوعها وحركتها وعلاقاتها، ثم حدّد طريقة الإخراج ونسبته.
-- **اجمع المعاملات في جملة واحدة:** قل «علوي-سفلي / يسار-يمين / تصميم فقط + 16:9 / 3:4 / خلفية هاتف»، ويمكنك إضافة مقاس الكمبيوتر أو الجهاز اللوحي أو الساعة الذكية.
-- **حدّد ما يجب الحفاظ عليه:** اذكر الأشخاص والأشياء والحركات والعلاقات والنص المطلوب إبقاؤه، واترك مساحة كافية للأسلوب كي يصمم التخطيط.
-- **اختر طريقة النص:** دع النموذج يولّد النص من الصورة، أو ثبّت الصياغة حرفياً عبر `--text exact --copy`، أو ألغِ النص تماماً عبر `--text none`.
-- **وضّح منطقتي الواقع والتصميم:** في العلوي-السفلي أو اليسار-يمين، اذكر أي منطقة تحتفظ بالصورة وأيها يعاد تصميمها؛ وفي التصميم فقط والخلفيات اذكر أن اللوحة كلها يعاد تصميمها.
-- **اختبر صورة واحدة قبل المعالجة الدفعية:** أكّد النمط والنسبة والنص واللغة على صورة واحدة، ثم استخدم الإعدادات نفسها لمجلد كامل؛ غيّر متغيراً واحداً في كل جولة.
-
-## البدء
-
-التثبيت من GitHub:
+**1. التثبيت.** يعمل مع Claude Code وCodex وغيرهما من الوكلاء الداعمين للمهارات:
 
 ```bash
 npx skills add https://github.com/nevertoday/xxd-panel-346 --skill xxd-panel-346
 ```
 
-بعد التثبيت أعد تشغيل جلسة Agent ثم استدعِ `$xxd-panel-346`. ويمكن إضافة `--global --agent codex --yes` للتثبيت على مستوى المستخدم.
+ثم أعد تشغيل جلسة الوكيل. يمكنك أيضاً تنفيذ `git clone` لهذا المستودع وربط المجلد بـ `~/.claude/skills/xxd-panel-346` أو `~/.codex/skills/xxd-panel-346`.
+
+**2. تأكد أن وكيلك يستطيع توليد الصور.** لا تحتوي هذه المهارة على نموذج صور خاص بها، بل تستخدم قدرة وكيلك على توليد الصور، ويُفضَّل GPT Image 2.
+
+- يعمل Codex مباشرة عندما يكون توليد الصور المدمج مفعّلاً.
+- أما Claude Code والوكلاء الذين لا يملكون توليد صور مدمجاً فيحتاجون إلى واجهة صور متوافقة مع OpenAI، ويستغرق الإعداد نحو خمس دقائق: راجع [إعداد توليد الصور](#إعداد-توليد-الصور).
+
+لست متأكداً؟ جرّب مباشرة. إذا تعذّر التوليد فستتوقف المهارة وتخبرك قبل أن تبدأ أي عمل.
+
+**3. أرسل صورة وقل جملة واحدة:**
+
+> استخدم xxd-panel-346 لتحويل هذه الصورة إلى ملصق علوي سفلي بنسبة 3:4 مع عنوان بالعربية.
+
+إذا كان طلبك كاملاً فسيبدأ فوراً، وما تركته (التخطيط أو النسبة أو النص) سيسألك عنه في سؤال أو سؤالين عادةً. تُحفظ النتائج بصيغة PNG في مجلد جديد داخل `~/Desktop/xxd/xxd-panel-346/`.
+
+## الصور الأنسب
+
+**تناسبه**
+
+- لقطات مقرّبة فيها وجه أو جزء يُعرف فوراً: شخص يحمل كوباً، وجه كلب، قطة
+- أشياء يومية في ضوء دافئ وألوان نظيفة: زهرة، رغيف خرج للتو من الفرن، سيارة قديمة
+- صور تريدها غلافاً لمجلة أسلوب حياة أو صورة رأسية لحساب على منصّات التواصل
+
+**لا تناسبه كثيراً**
+
+- صور يجب أن يظهر فيها مشهد كامل أو أشخاص كثيرون، إذ لا يُقرَّب إلا عنصر واحد أو جزء منه
+- طلب تفاصيل حادّة واضحة، لأن الأضلاع تكسّر الحدود
+- طلب مظهر مرسوم أو ألوان باردة رمادية أو ظلال سوداء كثيفة أو غلاف بلا أي نص
+
+## نماذج
+
+كل صورة أدناه نتيجة نهائية صنعتها هذه المهارة من صورة واحدة. استُخدمت صور مختلفة للمقارنات العلوية السفلية والجانبية.
+
+### علوي سفلي: الصورة فوق والتصميم تحت
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-01.png" alt="XXD Panel 346 · 01 · امرأة ترتشف القهوة"><br><sub>01 · امرأة ترتشف القهوة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-02.png" alt="XXD Panel 346 · 02 · كلب غولدن ريتريفر"><br><sub>02 · كلب غولدن ريتريفر</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-03.png" alt="XXD Panel 346 · 03 · عباد الشمس"><br><sub>03 · عباد الشمس</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-04.png" alt="XXD Panel 346 · 04 · حصان"><br><sub>04 · حصان</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary>عرض 16 أخرى</summary>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-05.png" alt="XXD Panel 346 · 05 · راكبة دراجة"><br><sub>05 · راكبة دراجة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-06.png" alt="XXD Panel 346 · 06 · ثعلب أحمر"><br><sub>06 · ثعلب أحمر</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-07.png" alt="XXD Panel 346 · 07 · أطفال يطاردون الفقاعات"><br><sub>07 · أطفال يطاردون الفقاعات</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-08.png" alt="XXD Panel 346 · 08 · كرز"><br><sub>08 · كرز</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-09.png" alt="XXD Panel 346 · 09 · يحمور"><br><sub>09 · يحمور</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-10.png" alt="XXD Panel 346 · 10 · رجل مسن يقرأ الجريدة"><br><sub>10 · رجل مسن يقرأ الجريدة</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-11.png" alt="XXD Panel 346 · 11 · سيارة كلاسيكية"><br><sub>11 · سيارة كلاسيكية</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-12.png" alt="XXD Panel 346 · 12 · برتقال"><br><sub>12 · برتقال</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-13.png" alt="XXD Panel 346 · 13 · امرأة بقبعة قش"><br><sub>13 · امرأة بقبعة قش</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-14.png" alt="XXD Panel 346 · 14 · راكب أمواج"><br><sub>14 · راكب أمواج</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-15.png" alt="XXD Panel 346 · 15 · بوظة في قمع"><br><sub>15 · بوظة في قمع</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-16.png" alt="XXD Panel 346 · 16 · يدان على البيانو"><br><sub>16 · يدان على البيانو</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-17.png" alt="XXD Panel 346 · 17 · منطاد هواء ساخن"><br><sub>17 · منطاد هواء ساخن</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-18.png" alt="XXD Panel 346 · 18 · كلب كورغي"><br><sub>18 · كلب كورغي</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-19.png" alt="XXD Panel 346 · 19 · ألبكة"><br><sub>19 · ألبكة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-20.png" alt="XXD Panel 346 · 20 · خبز العجين المخمّر"><br><sub>20 · خبز العجين المخمّر</sub></td>
+  </tr>
+</table>
+
+</details>
+
+### يمين ويسار: الصورة يساراً والتصميم يميناً
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-21.png" alt="XXD Panel 346 · 21 · امرأة تنظر إلى الأعلى"><br><sub>21 · امرأة تنظر إلى الأعلى</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-22.png" alt="XXD Panel 346 · 22 · وردة"><br><sub>22 · وردة</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-23.png" alt="XXD Panel 346 · 23 · قط برتقالي"><br><sub>23 · قط برتقالي</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-24.png" alt="XXD Panel 346 · 24 · راقصة باليه"><br><sub>24 · راقصة باليه</sub></td>
+  </tr>
+</table>
+
+<details>
+<summary>عرض 16 أخرى</summary>
+
+<table>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-25.png" alt="XXD Panel 346 · 25 · منارة"><br><sub>25 · منارة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-26.png" alt="XXD Panel 346 · 26 · كلب بودل"><br><sub>26 · كلب بودل</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-27.png" alt="XXD Panel 346 · 27 · شقائق في اليد"><br><sub>27 · شقائق في اليد</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-28.png" alt="XXD Panel 346 · 28 · عازف كمان"><br><sub>28 · عازف كمان</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-29.png" alt="XXD Panel 346 · 29 · كوكتيل أولد فاشند"><br><sub>29 · كوكتيل أولد فاشند</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-30.png" alt="XXD Panel 346 · 30 · طاووس"><br><sub>30 · طاووس</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-31.png" alt="XXD Panel 346 · 31 · عدّاء"><br><sub>31 · عدّاء</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-32.png" alt="XXD Panel 346 · 32 · حمار وحشي"><br><sub>32 · حمار وحشي</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-33.png" alt="XXD Panel 346 · 33 · جمل"><br><sub>33 · جمل</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-34.png" alt="XXD Panel 346 · 34 · صبّ اللاتيه"><br><sub>34 · صبّ اللاتيه</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-35.png" alt="XXD Panel 346 · 35 · عجلة دوّارة"><br><sub>35 · عجلة دوّارة</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-36.png" alt="XXD Panel 346 · 36 · نمر"><br><sub>36 · نمر</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-37.png" alt="XXD Panel 346 · 37 · ثنائي يرقص"><br><sub>37 · ثنائي يرقص</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-38.png" alt="XXD Panel 346 · 38 · عنب"><br><sub>38 · عنب</sub></td>
+  </tr>
+  <tr>
+    <td width="50%"><img src="./assets/examples/sample-39.png" alt="XXD Panel 346 · 39 · فتاة تقرأ"><br><sub>39 · فتاة تقرأ</sub></td>
+    <td width="50%"><img src="./assets/examples/sample-40.png" alt="XXD Panel 346 · 40 · بطريق ملكي"><br><sub>40 · بطريق ملكي</sub></td>
+  </tr>
+</table>
+
+</details>
+
+## قلها ببساطة
+
+لا حاجة إلى حفظ المعاملات. قل ما تريد:
+
+| تريد | قل |
+|---|---|
+| مقارنة علوية سفلية | اجعلها مقارنة علوية سفلية بنسبة 3:4 |
+| مقارنة يمين ويسار | اجعلها مقارنة جانبية 16:9 والصورة على اليسار |
+| التصميم فقط | التصميم فقط بلا صورة، عمودي 9:16 |
+| مجموعة خلفيات | خلفيات متناسقة للهاتف والجهاز اللوحي والحاسوب والساعة |
+| عدة نسب | اصنع هذه الصورة بنسب 1:1 و3:4 و16:9 |
+| نصك أنت | العنوان «دع الريح تمر» كما هو حرفياً |
+| بلا نص | بدون أي نص |
+| لغة النص | اكتب النص باليابانية |
+| مجلد كامل | حوّل كل صور هذا المجلد إلى مقارنات علوية سفلية |
+| مثل المرة السابقة | استخدم إعداداتي السابقة |
+
+تفضّل سطر الأوامر؟ المعاملات تقابل ما سبق واحداً بواحد:
 
 ```text
-/xxd-panel-346 photo.jpg --mode top-bottom --size 3:4 --text prompt --locale ar-SA
-/xxd-panel-346 photo.jpg --mode left-right --size 16:9 --text prompt --locale en-US
-/xxd-panel-346 photo.jpg --mode design-only --size 9:16 --text none --prefs off
+/xxd-panel-346 photo.jpg --mode top-bottom --size 3:4 --text prompt --locale ar
+/xxd-panel-346 photo.jpg --mode design-only --size 9:16 --text none
+/xxd-panel-346 ./photos --mode left-right --size 16:9 --text prompt --locale en-US
 ```
 
-راجع [SKILL.md](SKILL.md) لعقد التشغيل الكامل، ومهايئ التشغيل [بالإنجليزية](references/xxd-panel-346-prompt.en.md) أو [بالصينية](references/xxd-panel-346-prompt.zh-CN.md).
+كل المعاملات في قسم [المعاملات](#المعاملات).
+
+## أسئلة شائعة
+
+**هل يجب أن تظهر الصورة الأصلية؟** لا. اطلب «التصميم فقط» أو مجموعة خلفيات فتصبح اللوحة كلها تصميماً.
+
+**من يكتب النص؟** افتراضياً يكتبه نموذج الصور انطلاقاً من صورتك، وأنت تختار اللغة فقط. إن أعطيته كلماتك استُخدمت حرفياً، ويمكنك طلب عدم وجود نص. أي معلومة تبدو واقعية (أماكن، تواريخ، أرقام) تأتي منك أو مما يظهر في الصورة فقط، ولا تُختلق.
+
+**ماذا لو لم تعجبني النتيجة؟** قل «واحدة أخرى». يعيد الرسم من الصورة الأصلية بدلاً من تعديل النتيجة السابقة، لذا تختلف كل محاولة.
+
+**هل تختلط الصور في الدفعة الواحدة؟** لا. تُولَّد كل صورة وحدها ولا تستعير ألوان صورة أخرى أو نصها أو تكوينها. وتُسأل عن الإعدادات مرة واحدة للدفعة كلها.
+
+**إلى أين تذهب صوري؟** إلى نموذج الصور الذي يستخدمه وكيلك فقط. لا ترفع المهارة شيئاً إلى أي مكان آخر ولا تعرض العناوين أو المفاتيح.
+
+**ما علاقة هذا بلوحات Panel الأخرى؟** لوحات XXD Panel عائلة من الأساليب، لكل رقم أسلوب مستقل، فثبّت ما يعجبك فقط. لتدع الذكاء الاصطناعي يقترح أسلوباً لصورة أو تقارن عدة أساليب، استخدم الفهرس [xxd-panel-all](https://github.com/nevertoday/xxd-panel-all).
 
 ## الموجّه الأصلي
 
-يُحفظ [النص الصيني الكامل](references/original-prompt/zh-CN.md) حرفياً بوصفه المرجع الوحيد للإبداع والجماليات أثناء التشغيل. تتضمن هذه الدفعة إرشادات استخدام بخمس لغات، دون أربع ترجمات إضافية للنص الطويل. ملخصات الأسلوب للاكتشاف فقط ولا تحل محل الأصل.
+يحدّد هذا الأسلوبَ بالكامل [الموجّهُ الأصلي](references/original-prompt/zh-CN.md) الذي كتبه شياوشياودونغ (بالصينية). تضيف المهارة في آخره فقط إعدادات التخطيط والحجم والنص التي تختارها، ولا تلخّصه أو تترجمه أو تعيد كتابته.
 
-## فحص الملاءمة السريع
+ترجمات للقراءة (للاطلاع فقط ولا تُرسل إلى نموذج الصور): [English](references/original-prompt/en.md) · [日本語](references/original-prompt/ja.md) · [한국어](references/original-prompt/ko.md) · [العربية](references/original-prompt/ar.md)
 
-احفظ هوية الأصل مع إعادة إخراج التكوين، واجمع ملمس الخامة والفراغ المقصود. اختر نصاً حرفياً أو مولداً أو بلا نص، مع معالجة صورة واحدة أو مجلد متداخل والأنماط الأربعة أدناه.
+## إعداد توليد الصور
 
-## أنماط الإخراج الأربعة
+تحتاج إلى واجهة متوافقة مع OpenAI تقدّم `gpt-image-2` (أو نموذجاً متوافقاً) ومفتاح API لها. الخطوات التالية تنشئ إعداداً منفصلاً ولا تمس إعدادات Codex:
 
-- `top-bottom`: منطقتان أفقيتان كاملتا العرض فقط؛ الواقع في الأعلى والتصميم في الأسفل، 50% لكل منهما.
-- `left-right`: منطقتان عموديتان كاملتا الارتفاع فقط؛ الواقع يساراً والتصميم يميناً، 50% لكل منهما، ولا يتحول إلى تخطيط علوي/سفلي.
-- `design-only`: تعرض اللوحة الكاملة ترجمة Panel 346 التصميمية فقط، وتبقى الصورة مرجعاً غير ظاهر.
-- `wallpaper-pack`: ينشئ عملاً كاملاً للهاتف وiPad وسطح المكتب والساعة، إما كعائلة `linked` أو أربعة أعمال `independent`.
+```bash
+mkdir -p ~/.xxd-imagegen
+cat > ~/.xxd-imagegen/config.toml <<'EOF'
+model_provider = "image"
 
-يمكن جمع الأنماط والأحجام. تشمل النسب `1:1` و`3:4` و`4:3` و`4:5` و`5:4` و`2:3` و`3:2` و`9:16` و`16:9` و`21:9` و`5:7` و`7:5` والبكسلات الدقيقة. يمكن أن يكون النص مولداً أو حرفياً من المستخدم أو غائباً. عند إدخال مجلد، تُعالج كل صورة بمعزل عن الأخرى مع إعدادات تسليم مشتركة، وتوضع ملفات PNG النهائية مباشرة في مجلد مهمة جديد واحد.
+[model_providers.image]
+base_url = "https://api.openai.com/v1"   # or your compatible endpoint
+env_key = "XXD_IMAGE_API_KEY"
+EOF
+
+# add to ~/.zshrc or ~/.bashrc so your agent can read them
+echo 'export XXD_IMAGEGEN_CODEX_DIR=~/.xxd-imagegen' >> ~/.zshrc
+echo 'export XXD_IMAGE_API_KEY=your-key' >> ~/.zshrc
+```
+
+أعد فتح الطرفية والوكيل، ثم تحقّق مرة واحدة من مجلد هذه المهارة:
+
+```bash
+python3 scripts/configured_imagegen.py probe
+```
+
+إذا ظهر `"ok":true` فقد نجح الإعداد. يعرض الفحص الجاهزية فقط ولا يطبع العنوان أو المفتاح. إذا كان Codex يولّد الصور أصلاً عبر واجهة متوافقة فلا حاجة إلى هذه الخطوة.
+
+## المعاملات
+
+| المعامل | القيم |
+|---|---|
+| `--mode` | `top-bottom` علوي سفلي · `left-right` يمين ويسار · `design-only` التصميم فقط · `wallpaper-pack` خلفيات لأربعة أجهزة؛ يمكن الجمع |
+| `--size` | `auto` موصى به · `source` مثل الصورة · `1:1` `3:4` `4:3` `4:5` `5:4` `2:3` `3:2` `9:16` `16:9` `21:9` `5:7` `7:5` · أبعاد دقيقة مثل `2160x3840`؛ يمكن الجمع |
+| `--text` | `prompt` يُكتب من الصورة · `exact` كلماتك (مع `--copy "…"`) · `none` بلا نص |
+| `--locale` | لغة النص، مثل `zh-CN` `en-US` `ja-JP` `ko-KR` `ar` |
+| `--wallpaper` | `linked` مجموعة متناسقة · `independent` أربعة تصاميم مستقلة |
+| `--wallpaper-size` | أبعاد كل جهاز، مثل `phone=1440x3200,desktop=3840x2160` |
+| `--out` | مجلد إخراج آخر (الافتراضي `~/Desktop/xxd/xxd-panel-346/`) |
+| `--prefs` | `last` كالسابق · `edit` تعديل السابق · `new` اختيار جديد · `off` لا تحفظ هذه المرة · `clear` امسح السجل |
+
+- إذا اكتملت القيم فلا أسئلة، وإلا تُسأل عن الناقص فقط. مرّر مجلداً بدلاً من `photo.jpg` للمعالجة الدفعية.
+- تُولَّد التركيبات واحدة واحدة: نمطان × ثلاثة أحجام = 6 صور، كل منها مركّبة للوحتها لا مقصوصة.
+- المقارنات 50:50 بدقة. عادةً يرسم النموذج نصف التصميم فقط ويضع برنامج الصورة الأصلية كما هي بجانبه، فيكون الفاصل في المنتصف ولا تتغير الصورة.
+- أسماء الملفات بهذا الشكل `source-001-street-top-bottom-3x4-1152x1536.png`، وكلها في مجلد مهمة واحد.
+- يُحفظ التخطيط والحجم وطريقة النص واللغة فقط، ولا تُحفظ الصور أو النصوص أو المفاتيح.
 
 <!-- xxd-readme-ads:start -->
 ## عن XXD
@@ -207,3 +321,5 @@ XXD هو اختصار اسم علامة Xiaoxiaodong. أنشأ هذا المشر
 - لا تمنح الاتفاقية سوى ترخيص حقوق النشر والترخيص المحدود لبراءات الاختراع المنصوص عليهما صراحةً. ولا تمنح علامات تجارية أو أسماء علامات أو حقوقاً أخرى غير مذكورة، ولا يجوز لك منح ترخيصك من الباطن للآخرين.
 - إذا تلقيت إشعاراً كتابياً بمخالفة، فعليك العودة إلى الامتثال واتخاذ خطوات عملية لمعالجة المخالفة خلال 32 يوماً، وإلا تنتهي التراخيص فوراً. كما يؤدي الادعاء الكتابي بانتهاك براءة اختراع إلى إنهاء ترخيص البراءة.
 - تُقدَّم المواد «كما هي» ومن دون أي ضمان بالقدر الذي يسمح به القانون. ويتحمل المستخدم مخاطر الاستخدام وخسائره المحتملة.
+
+</div>
