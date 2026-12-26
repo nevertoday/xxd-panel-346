@@ -1,8 +1,25 @@
 {
   "skill_description": "XXD Panel 346｜Fluted Glass Cover: keeps the photo and pushes its subject into a full-bleed photographic close-up seen as if through vertical fluted glass — very fine, dense ribs covering the whole design, the image inside each rib narrowed and shifted slightly so outlines break into fine vertical serrations, a thin bright line on every rib edge, translucent warm afternoon light, the background melted into soft colour patches and the face or most recognisable part always in frame — finished as a lifestyle-magazine cover with a cream two-line thin serif masthead, spaced small sans-serif capitals, a short rule and cover notes on the blurred side; any Chinese is Simplified. It stays photographic, not illustrated. Outputs PNG top-bottom or left-right comparisons, design-only images, or phone/tablet/desktop/watch wallpapers, from one photo or a folder. Use when the user invokes xxd-panel-346 or asks for a fluted or reeded glass effect or a dreamy magazine cover from a photo.",
-  "short_description": "棱纹玻璃：把照片主体推成隔着细密竖棱玻璃拍下的满版近景，配杂志封面刊名",
+  "short_description": "细亮线特写·长虹玻璃折射·杂志封面：把照片主体推成隔着细密竖棱玻璃拍下的满版近景，配杂志封面刊名",
   "zh-CN": {
-    "name": "棱纹玻璃",
+    "name": "细亮线特写·长虹玻璃折射·杂志封面",
+    "old_name": "棱纹玻璃",
+    "open": "隔着密密的竖条玻璃看过去，按理早该糊了，这里的金毛却一眼就能认出来，左边虚成一片柔光，正好放刊名。",
+    "points": [
+      {
+        "title": "删掉单车照样认得出",
+        "text": "蓝砖墙前骑车那张，原图连人带车都在，砖缝很密。下半幅删了车和砖缝，推近到黑帽檐、侧脸和露肩。砖线糊平后，左边奶白阿拉伯文不被切乱，少了车凭帽檐和亮肩照样认得出是她。",
+        "sample": "sample-05.png"
+      },
+      {
+        "title": "单环切出串玻璃风铃",
+        "text": "窗边捧杯那张，原图耳垂下就一只蓝珠细银环。隔着细竖棱拍完，银圈拆成几道弯亮丝，蓝珠排成一溜小滴，活像挂着一串玻璃小风铃，让人想伸手一拨听它叮当响。",
+        "sample": "sample-01.png"
+      }
+    ],
+    "trick": "画长虹玻璃想避开拖影和粗柱子，得把折射拆细写：竖棱极细极密，影像在棱内压窄错位，轮廓碎成锯齿，每道棱边再提一条细亮线，质感全靠这四层细节撑起来。",
+    "trick_prompt": "满版特写，隔极细极密的竖向棱纹玻璃拍摄，棱内影像压窄错位、轮廓碎成小锯齿，棱边泛细亮线；一侧虚成暖光色块，配奶白细线衬线字。",
+    "when": "五官或轮廓好认的照片，背景再乱也行：宠物正脸、人像侧颜、一朵大花。",
     "tagline": "把照片主体推成满版近景，像隔着细密竖棱玻璃拍下的杂志封面。",
     "look": "主体被推近成满版近景，杂物删掉，仍是照片的真实质感，但整张像隔着一块竖向棱纹玻璃拍下：竖棱极细极密，每条里的影像被压窄、错开一点，轮廓碎成细密的竖向小锯齿，棱边各有一道细亮线，看不到玻璃边框。光线是通透的午后暖光，高光接近奶白，背景虚成柔和的色斑，脸或最能认出主体的部分一定在画面里。虚化的一侧放一组奶白色的杂志封面字：左上两行大号细线衬线刊名，下面是字距拉开的小号大写无衬线字、一道短横线和两三行注记，写照片里此刻的一个小动作、声音或温度；中文用简体，照片那一半不放字。",
     "traits": [
